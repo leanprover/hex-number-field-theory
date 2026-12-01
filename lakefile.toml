@@ -9,37 +9,37 @@ leanOptions = [
 [[require]]
 name = "HexMatrixTheory"
 git = "https://github.com/leanprover/hex-matrix-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexPolyTheory"
 git = "https://github.com/leanprover/hex-poly-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexPolyZTheory"
 git = "https://github.com/leanprover/hex-poly-z-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexRootsTheory"
 git = "https://github.com/leanprover/hex-roots-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexBerlekampZassenhausTheory"
 git = "https://github.com/leanprover/hex-berlekamp-zassenhaus-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexResultantTheory"
 git = "https://github.com/leanprover/hex-resultant-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexNumberField"
 git = "https://github.com/leanprover/hex-number-field.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "batteries"
